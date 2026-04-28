@@ -1,0 +1,4 @@
+seo_report_*
+__pycache__/
+*.pyc
+venv/
